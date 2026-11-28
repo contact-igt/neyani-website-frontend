@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CalendarDays, Check, ClipboardList, Clock3, ContactRound, Droplets, Eye, ImageIcon, MapPinned, Microscope, Phone, ScanEye, ShieldCheck, Sparkles, Sun, Waves } from "lucide-react";
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/cornea"),
   },
-  title: `Cornea Care — ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services/cornea"),
+  title: "Cornea Care",
   description: "Cornea assessment, imaging and care for corneal conditions at Neyani Eye Hospital in Gandhidham.",
 };
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { AlertTriangle, ArrowLeftRight, ArrowRight, Check, Clock3, Droplets, Eye, FileText, HeartHandshake, ImageIcon, Languages, Phone, ScanEye, ShieldCheck, SlidersHorizontal, Stethoscope, Zap } from "lucide-react";
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/oculoplasty"),
   },
-  title: `Oculoplasty & Watering Eye Care — ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services/oculoplasty"),
+  title: "Oculoplasty & Watering Eye Care",
   description: "Assessment for persistent watering eyes, eyelid concerns and tear-drainage symptoms at Neyani Eye Hospital in Gandhidham.",
 };
 

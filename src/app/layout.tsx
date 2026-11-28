@@ -3,6 +3,7 @@ import "./globals.css";
 import "slick-carousel/slick/slick.css";
 import { hospital } from "@/content/hospital";
 import { siteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -30,23 +31,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Dr. Yajuvendra Singh Rathore" }],
   creator: hospital.name,
   publisher: hospital.name,
-  openGraph: {
-    title: `${hospital.name} — Eye Hospital & Specialist in Gandhidham, Gujarat`,
-    description:
-      "Advanced eye care in Gandhidham, Gujarat — cataract surgery, glaucoma, diabetic retina care, pediatric ophthalmology, and more.",
-    url: siteUrl,
-    siteName: hospital.name,
-    locale: "en_IN",
-    type: "website",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: `${hospital.name} Building Facade in Gandhidham, Gujarat`,
-      },
-    ],
-  },
+  openGraph: getOpenGraphMetadata("/"),
   twitter: {
     card: "summary_large_image",
     title: `${hospital.name} — Eye Hospital in Gandhidham`,
@@ -130,7 +115,6 @@ const localBusinessSchema = {
     { "@type": "AdministrativeArea", name: "Gujarat" },
   ],
   priceRange: "₹₹",
-  medicalSpecialty: ["Ophthalmology"],
   availableService: [
     { "@type": "MedicalProcedure", name: "Cataract Surgery (Phaco & MICS)" },
     { "@type": "MedicalProcedure", name: "Glaucoma Care & Laser Iridotomy" },

@@ -11,7 +11,7 @@
   background-color: #d8f2f9;
   background-image:
     linear-gradient(90deg, rgb(225 247 252 / 18%), rgb(225 247 252 / 4%)),
-    url("/contact-appointment-bg.png");
+    url("/contact-appointment-bg.webp");
   background-position: center;
   background-size: cover;
 }

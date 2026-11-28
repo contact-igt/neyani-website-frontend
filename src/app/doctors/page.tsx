@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Quote } from "lucide-react";
@@ -16,7 +17,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/doctors"),
   },
-  title: `Our Doctors | ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/doctors"),
+  title: "Our Doctors",
   description: `Meet the ophthalmology specialists at ${hospital.name} in Gandhidham.`,
 };
 

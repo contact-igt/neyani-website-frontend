@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CalendarCheck, CalendarClock, CalendarDays, Check, ChevronDown, ClipboardPlus, Clock3, Droplets, Eye, FileText, Glasses, HeartHandshake, Languages, Microscope, ScanEye, ScanLine, ShieldCheck, Stethoscope, Phone, Users } from "lucide-react";
@@ -58,7 +59,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/general"),
   },
-  title: `${service.title} - ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services/general"),
+  title: service.title,
   description: service.description,
 };
 

@@ -167,7 +167,7 @@
   background-color: #f4f8fc;
   background-image:
     linear-gradient(90deg, rgb(244 248 252 / 90%), rgb(244 248 252 / 59%)),
-    url("/cornea-clinical-section-bg-v1.png");
+    url("/cornea-clinical-section-bg-v1.webp");
   background-position: center;
   background-size: cover;
 }
@@ -1403,7 +1403,7 @@
   border-radius: 50%;
   background: var(--brand-cyan);
 }
-.reasons { padding:clamp(72px,9vw,120px) 0; background-image:linear-gradient(rgb(255 255 255 / 16%),rgb(247 248 255 / 18%)),url('/cornea-clinical-section-bg-v1.png'); background-position:center; background-size:cover; }
+.reasons { padding:clamp(72px,9vw,120px) 0; background-image:linear-gradient(rgb(255 255 255 / 16%),rgb(247 248 255 / 18%)),url('/cornea-clinical-section-bg-v1.webp'); background-position:center; background-size:cover; }
 .reasonsHeading { max-width:760px; margin:0 auto 46px; text-align:center; }
 .reasonsHeading .sectionLabel { margin-inline:auto; }
 .reasonsHeading h2 {
@@ -1784,7 +1784,7 @@
   background-color: #f2fafc;
   background-image:
     linear-gradient(180deg, rgb(247 252 254 / 86%), rgb(237 248 251 / 62%)),
-    url("/cornea-clinical-section-bg-v1.png");
+    url("/cornea-clinical-section-bg-v1.webp");
   background-position: center;
   background-size: cover;
 }
@@ -2221,7 +2221,7 @@
 /* Cornea evaluation uses the same title scale as the other service sections. */
 .evaluation {
   background-color: var(--background-page);
-  background-image: linear-gradient(90deg, rgb(255 255 255 / 94%), rgb(255 255 255 / 66%)), url('/cornea-evaluation-clinic-bg-v1.png');
+  background-image: linear-gradient(90deg, rgb(255 255 255 / 94%), rgb(255 255 255 / 66%)), url('/cornea-evaluation-clinic-bg-v1.webp');
   background-position: center;
   background-size: cover;
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { Activity, Baby, Cpu, Droplets, Eye, Glasses, Layers, MonitorCheck, Scan, ScanEye, ArrowRight, Check, Focus, Sparkles, Sun } from "lucide-react";
@@ -13,7 +14,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services"),
   },
-  title: `Eye Care Treatments — ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services"),
+  title: "Eye Care Treatments",
   description: "Explore cataract, glaucoma, retina, pediatric, diagnostic and general eye care treatments at Neyani Eye Hospital in Gandhidham.",
 };
 

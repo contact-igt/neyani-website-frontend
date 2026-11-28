@@ -14,7 +14,7 @@
   position: absolute;
   z-index: -2;
   inset: 0;
-  background: url("/doctors-hero-background-v1.png") center / cover no-repeat;
+  background: url("/doctors-hero-background-v1.webp") center / cover no-repeat;
 }
 .heroInner {
   position: relative;

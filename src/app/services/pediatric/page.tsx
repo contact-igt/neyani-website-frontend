@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Baby, Brain, CalendarCheck, CalendarDays, Check, ChevronDown, ClipboardCheck, Eye, Glasses, HeartHandshake, Languages, Phone, ScanEye, School, ShieldCheck, Smile, Sparkles, Stethoscope, TrendingUp } from "lucide-react";
@@ -81,7 +82,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/pediatric"),
   },
-  title: `Pediatric Eye Care — ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services/pediatric"),
+  title: "Pediatric Eye Care",
   description: "Gentle pediatric eye examinations and specialist care for squint, lazy eye, refractive errors and childhood eye conditions in Gandhidham.",
 };
 
