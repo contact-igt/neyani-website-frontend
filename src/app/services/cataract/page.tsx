@@ -166,11 +166,6 @@ const cataractFaqs = [
     q: "Can cataract surgery be performed without an injection?",
     a: "Many patients can undergo modern phacoemulsification cataract surgery using topical anaesthetic eye drops. The appropriate anaesthesia technique depends on the patient's eye condition, medical history and surgical assessment.",
   },
-  {
-    q: "શું મોતિયાબિંદુનું ઓપરેશન ઇન્જેક્શન વગર થઈ શકે છે?",
-    a: "ઘણા દર્દીઓમાં આંખને સુન્ન કરવાના ટીપાં દ્વારા આધુનિક ફેકો પદ્ધતિથી મોતિયાબિંદુનું ઓપરેશન થઈ શકે છે. યોગ્ય પદ્ધતિ આંખની સ્થિતિ અને ડોક્ટરની તપાસ પર આધારિત છે.",
-    lang: "gu",
-  },
 ] as const;
 
 export const metadata: Metadata = {
