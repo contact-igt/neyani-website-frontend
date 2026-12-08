@@ -6,7 +6,7 @@ import { ChevronDown, CircleHelp } from "lucide-react";
 import { hospital } from "@/content/hospital";
 import styles from "./FAQ.module.css";
 
-type FAQItem = { q: string; a: string };
+type FAQItem = { q: string; a: string; lang?: string };
 
 type FAQProps = {
   faqs?: readonly FAQItem[];
@@ -36,7 +36,7 @@ export default function FAQ({
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
-              <article className={`${styles.item} ${isOpen ? styles.expanded : ""}`} key={faq.q}>
+              <article className={`${styles.item} ${isOpen ? styles.expanded : ""}`} key={faq.q} lang={faq.lang}>
                 <button onClick={() => setOpenIndex(isOpen ? null : index)} aria-expanded={isOpen} aria-controls={`faq-answer-${index}`}>
                   <span>{faq.q}</span><i><ChevronDown size={18} aria-hidden="true" /></i>
                 </button>

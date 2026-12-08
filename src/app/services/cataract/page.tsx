@@ -13,8 +13,6 @@ import WhatsAppFAB from "@/components/WhatsAppFAB/WhatsAppFAB";
 import { hospital } from "@/content/hospital";
 import styles from "./cataract.module.css";
 
-const cataract = hospital.priorityServices.find((service) => service.id === "cataract")!;
-
 const reasons = [
   { icon: Stethoscope, title: "Specialist-led care", description: "Care led by Dr. Yajuvendra Singh Rathore, MBBS, MS Ophthalmology (Reg. No: G-60559)." },
   { icon: Cpu, title: "Advanced technology", description: "The Oertli Faros phacoemulsification system and Zeiss Visu 160 operating microscope support precise cataract procedures." },
@@ -164,6 +162,15 @@ const cataractFaqs = [
     q: "Can I walk in, or do I need an appointment?",
     a: "Appointments are preferred and help us give you adequate time. Walk-ins are seen subject to availability. You can book quickly via WhatsApp or phone.",
   },
+  {
+    q: "Can cataract surgery be performed without an injection?",
+    a: "Many patients can undergo modern phacoemulsification cataract surgery using topical anaesthetic eye drops. The appropriate anaesthesia technique depends on the patient's eye condition, medical history and surgical assessment.",
+  },
+  {
+    q: "શું મોતિયાબિંદુનું ઓપરેશન ઇન્જેક્શન વગર થઈ શકે છે?",
+    a: "ઘણા દર્દીઓમાં આંખને સુન્ન કરવાના ટીપાં દ્વારા આધુનિક ફેકો પદ્ધતિથી મોતિયાબિંદુનું ઓપરેશન થઈ શકે છે. યોગ્ય પદ્ધતિ આંખની સ્થિતિ અને ડોક્ટરની તપાસ પર આધારિત છે.",
+    lang: "gu",
+  },
 ] as const;
 
 export const metadata: Metadata = {
@@ -171,8 +178,8 @@ export const metadata: Metadata = {
     canonical: absoluteUrl("/services/cataract"),
   },
   openGraph: getOpenGraphMetadata("/services/cataract"),
-  title: cataract.title,
-  description: cataract.description,
+  title: "Cataract Surgery in Gandhidham, Kutch",
+  description: "Explore micro-incision cataract surgery, topical anaesthesia and advanced intraocular lens options at Neyani Eye Hospital, Gandhidham. Book a consultation.",
 };
 
 export default function CataractPage() {
@@ -185,7 +192,7 @@ export default function CataractPage() {
           <div className={styles.heroPanel}>
             <div className={styles.copy}>
               <p className={styles.kicker}><span><Eye size={16} aria-hidden="true" /></span> Advanced cataract care</p>
-              <h1 id="cataract-heading">Clearer vision.<br /><span>Care designed around you.</span></h1>
+              <h1 id="cataract-heading">Advanced Cataract Surgery<br /> <span>in Gandhidham</span></h1>
               <p className={styles.intro}>Micro-incision cataract surgery using Oertli Faros technology, with topical anaesthesia in suitable cases. Treatment is planned after an individual eye examination.</p>
               <div className={styles.actions}>
                 <Link href="/contact#appointment" className={styles.primary}>Book a consultation <span><ArrowRight size={18} aria-hidden="true" /></span></Link>
