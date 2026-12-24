@@ -5,6 +5,8 @@ import { absoluteUrl } from "@/config/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   // Core static pages
   const corePages: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/privacy-policy` },
+    { url: `${baseUrl}/terms-and-conditions` },
     {
       url: absoluteUrl("/"),
       changeFrequency: "weekly",
