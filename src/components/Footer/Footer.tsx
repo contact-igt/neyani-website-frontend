@@ -24,7 +24,10 @@ export default function Footer() {
           <span>Specialist ophthalmology for Gandhidham and the wider Kutch region.</span>
         </div>
 
-        <nav aria-label="Footer navigation"><h3>Quick links</h3><Link href="/">Home</Link><Link href="/about">About us</Link><Link href="/doctors">Our doctors</Link><Link href="/contact#appointment">Book a visit</Link><Link href="/contact">Contact</Link></nav>
+        <nav aria-label="Footer navigation"><h3>Quick links</h3><Link href="/">Home</Link><Link href="/about">About us</Link><Link href="/doctors">Our doctors</Link><Link href="/contact#appointment">Book a visit</Link><Link href="/contact">Contact</Link>
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
+        </nav>
         <nav aria-label="Eye care services">
           <h3>Services</h3>
           <Link href="/services/cataract">Cataract Surgery</Link>
@@ -46,6 +49,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} {hospital.name}. All rights reserved.</p>
           <p className={styles.registration}>{hospital.clinicalRegistration}</p>
         </div>
+        <p className={styles.credit}>Powered by Invictus Global Tech Pvt Ltd</p>
         <p className={styles.disclaimer}>Information on this website does not replace a clinical examination or medical advice.</p>
       </div>
     </footer>

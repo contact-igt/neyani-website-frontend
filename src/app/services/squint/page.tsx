@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Baby, CalendarDays, Check, Eye, Focus, Glasses, HeartHandshake, Languages, Phone, ScanEye, ShieldCheck, SlidersHorizontal, Stethoscope, Users } from "lucide-react";
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/squint"),
   },
-  title: `Squint Care — ${hospital.name}`,
+  openGraph: getOpenGraphMetadata("/services/squint"),
+  title: "Squint Care",
   description: "Squint assessment and eye-alignment care for children and adults at Neyani Eye Hospital in Gandhidham.",
 };
 

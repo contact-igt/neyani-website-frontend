@@ -1,6 +1,6 @@
 .section {
   padding: clamp(82px, 9vw, 128px) 0;
-  background: #fff url("/about-facilities-background-v2.png") center / cover no-repeat;
+  background: #fff url("/about-facilities-background-v2.webp") center / cover no-repeat;
 }
 .inner { max-width: 1540px !important; }
 .heading {

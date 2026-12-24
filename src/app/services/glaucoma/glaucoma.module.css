@@ -176,7 +176,7 @@
       rgb(255 255 255 / 8%) 52%,
       rgb(226 247 252 / 16%)
     ),
-    url("/glaucoma-understanding-section-bg.png");
+    url("/glaucoma-understanding-section-bg.webp");
   background-position: center;
   background-size: cover;
 }
@@ -402,7 +402,7 @@
   padding: clamp(72px, 9vw, 120px) 0;
   background-image:
     linear-gradient(rgb(255 255 255 / 16%), rgb(247 248 255 / 18%)),
-    url("/optical-contour-section-bg.png");
+    url("/optical-contour-section-bg.webp");
   background-position: center;
   background-size: cover;
 }
@@ -547,7 +547,7 @@
       rgb(255 255 255 / 8%) 52%,
       rgb(232 246 252 / 16%)
     ),
-    url("/glaucoma-check-section-bg.png");
+    url("/glaucoma-check-section-bg.webp");
   background-position: center;
   background-size: cover;
 }

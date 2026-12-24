@@ -135,8 +135,7 @@ function TechCard({ item, index }: { item: (typeof hospital.techSpotlight.items)
           alt={image.alt}
           fill
           quality={88}
-          priority={index === 0}
-          loading={index === 0 ? "eager" : "lazy"}
+          loading="lazy"
           sizes="(max-width: 620px) 85vw, (max-width: 1024px) 340px, 360px"
         />
       </div>

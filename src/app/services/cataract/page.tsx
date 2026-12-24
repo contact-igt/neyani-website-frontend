@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl } from "@/config/site";
+import { getOpenGraphMetadata } from "@/config/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CalendarCheck, CalendarDays, Check, ChevronDown, Cpu, Droplets, Eye, Focus, HeartHandshake, Languages, Microscope, Phone, ScanEye, ScanLine, ShieldCheck, SlidersHorizontal, Stethoscope, TrendingUp } from "lucide-react";
@@ -11,8 +12,6 @@ import BenefitsSlider from "@/components/BenefitsSlider/BenefitsSlider";
 import WhatsAppFAB from "@/components/WhatsAppFAB/WhatsAppFAB";
 import { hospital } from "@/content/hospital";
 import styles from "./cataract.module.css";
-
-const cataract = hospital.priorityServices.find((service) => service.id === "cataract")!;
 
 const reasons = [
   { icon: Stethoscope, title: "Specialist-led care", description: "Care led by Dr. Yajuvendra Singh Rathore, MBBS, MS Ophthalmology (Reg. No: G-60559)." },
@@ -163,14 +162,19 @@ const cataractFaqs = [
     q: "Can I walk in, or do I need an appointment?",
     a: "Appointments are preferred and help us give you adequate time. Walk-ins are seen subject to availability. You can book quickly via WhatsApp or phone.",
   },
+  {
+    q: "Can cataract surgery be performed without an injection?",
+    a: "Many patients can undergo modern phacoemulsification cataract surgery using topical anaesthetic eye drops. The appropriate anaesthesia technique depends on the patient's eye condition, medical history and surgical assessment.",
+  },
 ] as const;
 
 export const metadata: Metadata = {
   alternates: {
     canonical: absoluteUrl("/services/cataract"),
   },
-  title: `${cataract.title} — ${hospital.name}`,
-  description: cataract.description,
+  openGraph: getOpenGraphMetadata("/services/cataract"),
+  title: "Cataract Surgery in Gandhidham, Kutch",
+  description: "Explore micro-incision cataract surgery, topical anaesthesia and advanced intraocular lens options at Neyani Eye Hospital, Gandhidham. Book a consultation.",
 };
 
 export default function CataractPage() {
@@ -183,7 +187,7 @@ export default function CataractPage() {
           <div className={styles.heroPanel}>
             <div className={styles.copy}>
               <p className={styles.kicker}><span><Eye size={16} aria-hidden="true" /></span> Advanced cataract care</p>
-              <h1 id="cataract-heading">Clearer vision.<br /><span>Care designed around you.</span></h1>
+              <h1 id="cataract-heading">Advanced Cataract Surgery<br /> <span>in Gandhidham</span></h1>
               <p className={styles.intro}>Micro-incision cataract surgery using Oertli Faros technology, with topical anaesthesia in suitable cases. Treatment is planned after an individual eye examination.</p>
               <div className={styles.actions}>
                 <Link href="/contact#appointment" className={styles.primary}>Book a consultation <span><ArrowRight size={18} aria-hidden="true" /></span></Link>

@@ -1,0 +1,50 @@
+.main {
+  padding: calc(88px + clamp(36px, 6vw, 88px)) 6% 80px;
+  background: linear-gradient(var(--background-section), var(--background-page) 440px);
+}
+
+.main article {
+  max-width: 46rem;
+  margin: auto;
+  color: var(--text-primary);
+  line-height: 1.8;
+}
+
+.main h1,
+.main h2 {
+  color: var(--title-primary);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.main h1 {
+  font-size: clamp(2.1rem, 5vw, 3.75rem);
+  letter-spacing: -0.045em;
+}
+
+.main h1 + p {
+  margin-top: 1.25rem;
+  font-size: 1.125rem;
+}
+
+.main p + p {
+  margin-top: 0.85rem;
+}
+
+.main h2 {
+  margin: 2rem 0 0.65rem;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+.main a {
+  color: var(--brand-primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.main small {
+  display: block;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: ProfilePageProps): Promise<Me
   if (!profile) return {};
   const canonicalUrl = absoluteUrl(`/doctors/${profile.doctor.id}`);
   return {
-    title: `${profile.doctor.name} — ${profile.doctor.role} | ${hospital.name}`,
+    title: `${profile.doctor.name} — ${profile.doctor.role}`,
     description: profile.description,
     alternates: {
       canonical: canonicalUrl,
@@ -55,14 +55,14 @@ export default async function DoctorProfilePage({ params }: ProfilePageProps) {
   const isLead = type === "lead";
   const otherDoctors = doctorProfiles.filter((item) => item.doctor.id !== doctor.id);
 
-  const physicianSchema = {
+  const personSchema = {
     "@context": "https://schema.org",
-    "@type": "Physician",
+    "@type": "Person",
+    url: absoluteUrl(`/doctors/${doctor.id}`),
     name: doctor.name,
     jobTitle: doctor.role,
     description: profile.description,
     image: absoluteUrl(image),
-    medicalSpecialty: profile.specialty || "Ophthalmology",
     knowsLanguage: hospital.languages,
     worksFor: {
       "@type": "MedicalClinic",
@@ -76,7 +76,7 @@ export default async function DoctorProfilePage({ params }: ProfilePageProps) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
       />
       <Header />
       <main className={heroStyles.main}>

@@ -32,8 +32,8 @@ export default function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="hero-heading">
       <Slider {...sliderSettings} className={styles.heroSlider} aria-label="Neyani Eye Hospital highlights">
-        {slides.map(({ image, alt, position }) => <div className={styles.heroSlide} key={image}>
-          <Image src={image} alt={alt} fill priority quality={95} sizes="100vw" className={styles.heroImage} style={{ objectPosition: position }} />
+        {slides.map(({ image, alt, position }, index) => <div className={styles.heroSlide} key={image}>
+          <Image src={image} alt={alt} fill preload={index === 0} quality={95} sizes="100vw" className={styles.heroImage} style={{ objectPosition: position }} />
         </div>)}
       </Slider>
       <div className={styles.panel}>
